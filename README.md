@@ -1,6 +1,6 @@
 # Hōlus Nutrition Counselling
 
-Static website for Hōlus Nutrition Counselling, an evidence-informed and person-centred nutrition counselling practice.
+Static website for Hōlus Nutrition Counselling, an evidence-informed and person-centred Nutrition Counselling practice.
 
 ## Website
 

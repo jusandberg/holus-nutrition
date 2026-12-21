@@ -16,7 +16,7 @@
       title: 'Hōlus Nutrition Counselling',
       summary: 'Personalized nutrition education with Juliana dos Santos, built around your body, routines and real life.',
       url: '/',
-      keywords: ['nutrition in context', 'nutritionist', 'Ottawa', 'Stittsville', 'Kanata', 'Ontario', 'Juliana dos Santos', 'RNCP', 'NNCP', 'CFNP']
+      keywords: ['nutrition in context', 'nutritionist', 'nutrition counsellor', 'Ottawa', 'Stittsville', 'Kanata', 'Ontario', 'Juliana dos Santos', 'RNCP', 'NNCP', 'CFNP']
     },
     {
       id: 'page-about',
@@ -24,12 +24,12 @@
       title: 'About Juliana',
       summary: 'Meet Juliana dos Santos and learn about the practical, personalized approach behind Hōlus.',
       url: '/about/',
-      keywords: ['about', 'Juliana', 'credentials', 'RNCP', 'NNCP', 'CFNP', 'nutritionist', 'professional background']
+      keywords: ['about', 'Juliana', 'credentials', 'RNCP', 'NNCP', 'CFNP', 'nutritionist', 'nutrition counsellor', 'professional background']
     },
     {
       id: 'page-services',
       type: 'Page',
-      title: 'Nutrition counselling services',
+      title: 'Nutrition Counselling services',
       summary: 'Explore consultations, follow-ups, packages, pricing and elective nutrition testing.',
       url: '/nutritional-counselling/',
       keywords: ['services', 'appointments', 'pricing', 'cost', 'booking', 'consultation', 'package', 'testing']
@@ -102,7 +102,7 @@
     {
       id: 'service-follow-up',
       type: 'Service',
-      title: 'Nutritional Counselling Follow-Up',
+      title: 'Nutrition Counselling Follow-Up',
       summary: 'Review what is working, work through barriers and adjust your nutrition plan together.',
       url: '/nutritional-counselling/#follow-up',
       keywords: ['follow up', 'follow-up', 'check in', 'progress', '30 minute', 'price', 'cost', 'adjust plan']
@@ -330,7 +330,7 @@
       id: 'faq-collaboration',
       type: 'FAQ',
       title: 'Can you work alongside my physician or another practitioner?',
-      summary: 'Nutrition counselling can complement care from a physician, prescriber or another practitioner.',
+      summary: 'Nutrition Counselling can complement care from a physician, prescriber or another practitioner.',
       url: '/faq/#collaborative-care',
       keywords: ['physician', 'doctor', 'prescriber', 'healthcare team', 'collaborative care', 'multidisciplinary']
     },

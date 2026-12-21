@@ -16,7 +16,7 @@
       title: 'Hōlus Nutrition Counselling',
       summary: 'Personalized nutrition education with Juliana dos Santos, built around your body, routines and real life.',
       url: '/',
-      keywords: ['nutrition in context', 'nutritionist', 'nutrition counsellor', 'Ottawa', 'Stittsville', 'Kanata', 'Ontario', 'Juliana dos Santos', 'RNCP', 'NNCP', 'CFNP']
+      keywords: ['nutrition in context', 'nutritionist', 'nutrition counsellor', 'Ottawa', 'Stittsville', 'Kanata', 'Ontario', 'Juliana dos Santos']
     },
     {
       id: 'page-about',
@@ -24,7 +24,7 @@
       title: 'About Juliana',
       summary: 'Meet Juliana dos Santos and learn about the practical, personalized approach behind Hōlus.',
       url: '/about/',
-      keywords: ['about', 'Juliana', 'credentials', 'RNCP', 'NNCP', 'CFNP', 'nutritionist', 'nutrition counsellor', 'professional background']
+      keywords: ['about', 'Juliana', 'credentials', 'nutritionist', 'nutrition counsellor', 'professional background']
     },
     {
       id: 'page-services',
@@ -348,7 +348,7 @@
       title: 'Are appointments covered by insurance or benefits?',
       summary: 'Coverage varies by plan. Receipts list Juliana’s professional designations for benefit claims.',
       url: '/faq/#insurance-benefits',
-      keywords: ['insurance', 'benefits', 'extended health', 'coverage', 'receipt', 'claim', 'reimbursement', 'RNCP', 'NNCP', 'CFNP']
+      keywords: ['insurance', 'benefits', 'extended health', 'coverage', 'receipt', 'claim', 'reimbursement']
     },
 
     {

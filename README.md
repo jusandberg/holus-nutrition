@@ -1,3 +1,6 @@
 # hōlus. Nutrition website
 
-Published at https://holus.ca. The previous site is saved on the `old-site` branch.
+https://holus.ca shows a holding page for now.
+
+- `new-site`: the full new website, ready to publish
+- `old-site`: the previous website
